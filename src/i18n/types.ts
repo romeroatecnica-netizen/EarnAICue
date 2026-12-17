@@ -1,10 +1,10 @@
-import type {AffiliateItem, FaqEntry, SeoArticleSection} from '@/src/types/course';
+import type {FaqEntry, SeoArticleSection} from '@/src/types/course';
 
 export interface UiDictionary {
   metaTitle: string;
   metaDescription: string;
   navTracks: string;
-  navCalculator: string;
+  navSimulator: string;
   navGuide: string;
   navFaq: string;
   heroTitle: string;
@@ -76,7 +76,6 @@ export interface UiDictionary {
   calcStatusTight: string;
   calcStatusNegative: string;
   calcDisclaimer: string;
-  adLabel: string;
   guideTitle: string;
   guideIntro: string;
   comparisonTitle: string;
@@ -88,13 +87,7 @@ export interface UiDictionary {
   seoSections: SeoArticleSection[];
   faqTitle: string;
   faqs: FaqEntry[];
-  affiliateTitle: string;
-  affiliateSubtitle: string;
-  affiliateDisclosure: string;
-  affiliateCta: string;
-  affiliateItems: AffiliateItem[];
   transparentNoticeTitle: string;
   transparentNoticeText: string;
   footerSummary: string;
-  footerCanonicalLabel: string;
 }

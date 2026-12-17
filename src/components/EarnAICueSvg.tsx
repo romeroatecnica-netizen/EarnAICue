@@ -142,7 +142,7 @@ export function EarnAICueSvg({dict}: EarnAICueSvgProps) {
           fontSize="11.5"
           fontFamily="IBM Plex Mono, monospace"
         >
-          QA Hours + Net $/hr
+          QA Hours + Net $/hr Simulation
         </text>
         <text
           x="480"

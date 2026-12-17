@@ -170,11 +170,11 @@ Notas verificadas:
     trackId: 'sites',
     order: 1,
     title: 'Arquitectura por Intención de Búsqueda y Clusters Sin Relleno',
-    seoQuestion: '¿Cómo elegir temáticas rentables para monetizar webs con IA, SEO y AdSense?',
+    seoQuestion: '¿Cómo elegir temáticas rentables para monetizar webs con IA y SEO orgánico?',
     directAnswer:
-      'Apunta a clusters de "cómo hacer + cálculo + comparativa" donde el usuario busca datos estructurados y herramientas rápidas, evitando definiciones enciclopédicas genéricas.',
+      'Apunta a clusters de "cómo hacer + simulación + comparativa" donde el usuario busca datos estructurados y herramientas rápidas, evitando definiciones enciclopédicas genéricas.',
     deepExplanation:
-      'Las búsquedas superficiales quedan absorbidas por respuestas automáticas. Las webs nicho sostenibles ganan resolviendo decisiones concretas: compatibilidades, comparativas con cifras reales, normativa local y calculadoras útiles.',
+      'Las búsquedas superficiales quedan absorbidas por respuestas automáticas. Las webs nicho sostenibles ganan resolviendo decisiones concretas: compatibilidades, comparativas con cifras reales, normativa local y simuladores útiles.',
     steps: [
       'Elige un subnicho acotado (ej. dimensionado solar doméstico, costes de envíos para tiendas, trámites regionales).',
       'Agrupa 15–25 consultas por intención: guía práctica, tabla comparativa y utilidad interactiva.',
@@ -185,16 +185,16 @@ Notas verificadas:
     templateContent: `Dominio Temático: [TEMA]
 Página Pilar (/guia): [Consulta principal]
 Artículos de Soporte (Respuesta + Tabla):
-1. [Cómo calcular / elegir X] -> enlaza a Pilar + Herramienta
+1. [Cómo estimar / elegir X] -> enlaza a Pilar + Herramienta
 2. [Comparativa X vs Y con especificaciones reales] -> enlaza a Pilar
 3. [Errores frecuentes y checklist] -> enlaza a Pilar
-Utilidad Interactiva (/calculadora): [Resuelve el cálculo al instante]`,
+Utilidad Interactiva (/simulador): [Resuelve el escenario al instante]`,
     youtubeSearchQuery: 'arquitectura seo clusters intencion de busqueda web nicho',
     quiz: {
       question: '¿Qué tipo de consulta ofrece mayor resiliencia SEO hoy para una web temática?',
       options: [
         'Definiciones de diccionario de una frase',
-        'Flujos de decisión, comparativa y cálculo apoyados en tablas verificadas y utilidades',
+        'Flujos de decisión, comparativa y simulación apoyados en tablas verificadas y utilidades',
         'Noticias diarias sin relación entre sí',
       ],
       correctIndex: 1,
@@ -212,7 +212,7 @@ Utilidad Interactiva (/calculadora): [Resuelve el cálculo al instante]`,
     title: 'Guías Verificables Combinadas con Utilidades Interactivas',
     seoQuestion: '¿Cómo crear contenido SEO con IA que cumpla con los criterios de contenido útil?',
     directAnswer:
-      'Empieza con una respuesta directa en las dos primeras líneas, respalda cada afirmación con tablas verificadas e integra una checklist o minicalculadora en la misma página.',
+      'Empieza con una respuesta directa en las dos primeras líneas, respalda cada afirmación con tablas verificadas e integra una checklist o minisimulador en la misma página.',
     deepExplanation:
       'La IA ayuda a estructurar esquemas y ordenar especificaciones, pero el valor diferencial está en contrastar datos reales y ofrecer una herramienta ejecutable en el navegador.',
     steps: [
@@ -226,7 +226,7 @@ Utilidad Interactiva (/calculadora): [Resuelve el cálculo al instante]`,
 H1: [Título orientado a resultado]
 Respuesta directa arriba del pliegue (máx. 45 palabras): [Síntesis clara]
 Columnas de la tabla comparativa: [Opción | Coste | Tiempo | Mejor para | Límite]
-Elemento interactivo: [Checklist / Calculadora]
+Elemento interactivo: [Checklist / Simulador]
 Fecha de verificación manual: [AAAA-MM-DD]`,
     youtubeSearchQuery: 'contenido util seo tablas comparativas herramientas web',
     quiz: {
@@ -248,43 +248,43 @@ Fecha de verificación manual: [AAAA-MM-DD]`,
     id: 'sites-3',
     trackId: 'sites',
     order: 3,
-    title: 'Bloques AdSense y Display Limpios Sin Castigar CLS ni UX',
-    seoQuestion: '¿Cómo integrar Google AdSense en una web con IA sin provocar saltos de diseño (CLS)?',
+    title: 'Diseño Sin Saltos Visuales (CLS) y Patrocinios Nativos Limpios',
+    seoQuestion: '¿Cómo integrar patrocinios o menciones comerciales en una web sin degradar Core Web Vitals?',
     directAnswer:
-      'Reserva contenedores con min-height fija entre bloques grandes, carga el script de forma asíncrona y mantén los anuncios lejos de botones e interactividad.',
+      'Usa tarjetas estáticas ligeras con altura definida entre secciones principales, evita scripts externos pesados y mantén la navegación y las herramientas interactivas totalmente despejadas.',
     deepExplanation:
-      'El CLS empeora cuando un anuncio tarda en cargar y desplaza el texto bajo el dedo del usuario. Reservar espacio previo y ocultar anuncios en @media print protege el rendimiento y evita clics accidentales.',
+      'El CLS empeora cuando scripts externos cargan tarde y desplazan el texto bajo el dedo del usuario. Las menciones estáticas de patrocinadores directos o productos propios mantienen CLS cercano a cero y velocidad instantánea.',
     steps: [
-      'Inserta una sola vez el script oficial async de AdSense en <head> con tu identificador ca-pub.',
-      'Envuelve cada bloque en un contenedor con min-height definida (ej. 140px–250px) y etiqueta discreta.',
-      'Colócalos solo entre secciones principales, nunca pegados a botones de copiar o encima de la herramienta.',
-      'Añade display: none en @media print y valida CLS < 0.1 en DevTools.',
+      'Evita redes publicitarias pesadas que inyecten JavaScript lento o provoquen saltos visuales.',
+      'Reserva dimensiones explícitas y espaciado limpio para cualquier mención de socio directo solo entre bloques principales.',
+      'Mantén el H1, la cabecera y los controles interactivos libres de distracciones promocionales.',
+      'Añade display: none en @media print sobre avisos comerciales y valida CLS < 0.1 en DevTools.',
     ],
-    templateTitle: 'Patrón Contenedor AdSense Sin CLS',
+    templateTitle: 'Patrón de Tarjeta de Patrocinio Sin CLS',
     templateContent: `<aside
-  aria-label="Publicidad"
-  class="my-8 min-h-[140px] rounded-xl border border-slate-200 bg-white p-3 flex flex-col items-center justify-center print:hidden"
+  aria-label="Recurso de socio editorial"
+  class="my-8 min-h-[112px] rounded-xl border border-slate-200 bg-white p-4 flex flex-col justify-center print:hidden"
 >
-  <span class="text-[11px] text-slate-400 mb-2">Espacio Publicitario</span>
-  <ins class="adsbygoogle block w-full"
-       data-ad-client="ca-pub-4319665628083464"
-       data-ad-slot="TU_SLOT_ID"
-       data-ad-format="auto"
-       data-full-width-responsive="true"></ins>
+  <span class="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
+    Recurso Patrocinado
+  </span>
+  <p class="mt-1 text-sm text-slate-700">
+    [Herramienta o recurso B2B verificado directamente por el equipo editorial]
+  </p>
 </aside>`,
-    youtubeSearchQuery: 'google adsense evitar cls cumulative layout shift core web vitals',
+    youtubeSearchQuery: 'evitar cls cumulative layout shift core web vitals webs rapidas',
     quiz: {
-      question: '¿Para qué sirve fijar un min-height CSS en los contenedores de AdSense?',
+      question: '¿Por qué las menciones estáticas ligeras protegen mejor los Core Web Vitals que los banners externos pesados?',
       options: [
-        'Para forzar más anuncios por pantalla',
-        'Para reservar espacio previo y evitar saltos visuales (CLS = 0) al cargar el anuncio',
-        'Para desactivar el diseño adaptable móvil',
+        'Porque cargan más scripts de seguimiento',
+        'Porque preservan la carga instantánea, cero saltos visuales (CLS) y la confianza del lector',
+        'Porque desactivan el diseño adaptable móvil',
       ],
       correctIndex: 1,
       explanation:
-        'Reservar la altura evita desplazamientos bruscos de lectura o clics erróneos.',
+        'Evitar scripts pesados de terceros mantiene textos y botones inmóviles y protege la experiencia móvil.',
     },
-    keywords: ['web', 'adsense', 'cls', 'display', 'ux', 'core web vitals'],
+    keywords: ['web', 'patrocinios', 'cls', 'ux', 'core web vitals'],
     defaultExecHours: 3,
     defaultReviewHours: 2,
   },
@@ -292,37 +292,37 @@ Fecha de verificación manual: [AAAA-MM-DD]`,
     id: 'sites-4',
     trackId: 'sites',
     order: 4,
-    title: 'Afiliación Contextual Ética, Transparencia y Recurrencia',
-    seoQuestion: '¿Cómo monetizar webs con afiliación de Amazon u otros programas sin perder credibilidad?',
+    title: 'Productos Digitales Propios, Transparencia Editorial y Recurrencia',
+    seoQuestion: '¿Cómo monetizar webs temáticas directamente con guías y plantillas propias sin perder credibilidad?',
     directAnswer:
-      'Recomienda únicamente libros, periféricos o herramientas útiles para el flujo de esa página, usa rel="sponsored nofollow noopener" y muestra un aviso claro de afiliación.',
+      'Ofrece hojas de cálculo, cuadernos de trabajo o plantillas descargables directamente ligadas a la guía, etiqueta con transparencia cualquier oferta comercial y mantén la utilidad principal gratuita.',
     deepExplanation:
-      'Los listados artificiales convierten mal y dañan la reputación. Un bloque discreto al final de la guía con productos coherentes y transparencia normativa genera ingresos estables.',
+      'Depender únicamente de redes de terceros expone tus márgenes a recortes repentinos. Combinar guías y utilidades gratuitas con recursos propios de pago o patrocinios directos conserva mejores márgenes y control total.',
     steps: [
-      'Selecciona 2 a 4 categorías realmente útiles para el lector de esa guía (libros técnicos, libretas, hardware ergonómico).',
-      'Ubica el bloque de afiliación debajo de la herramienta principal sin interrumpir el tutorial.',
-      'Configura target="_blank" rel="sponsored nofollow noopener" y tu tag de afiliado verificado.',
-      'Muestra un aviso visible y honesto sobre la comisión sin coste adicional.',
+      'Audita tus páginas con más tráfico orgánico e identifica la plantilla, pack de procedimientos o PDF que el lector necesita después.',
+      'Ubica un único bloque discreto de recurso propio debajo de la herramienta principal sin interrumpir el tutorial.',
+      'Usa rel="sponsored noopener" en cualquier enlace patrocinado y explica las condiciones comerciales con claridad.',
+      'Revisa trimestralmente devoluciones y actualizaciones para mantener la vigencia técnica del recurso.',
     ],
-    templateTitle: 'Checklist de Afiliación Contextual',
-    templateContent: `[ ] Productos coherentes con la guía o herramienta de la página
-[ ] Aviso visible de afiliación junto al bloque
-[ ] Atributos target="_blank" rel="sponsored nofollow noopener" en cada enlace
-[ ] Parámetro de afiliado verificado (?tag=bastelar-21)
+    templateTitle: 'Checklist de Monetización Editorial Directa',
+    templateContent: `[ ] Recurso digital o patrocinador coherente con la guía de la página
+[ ] Aviso comercial transparente junto a la recomendación
+[ ] Herramienta gratuita principal rápida y sin obstrucciones
+[ ] Enlaces patrocinados con target="_blank" rel="sponsored noopener"
 [ ] Sin cuentas atrás falsas ni promesas engañosas`,
-    youtubeSearchQuery: 'marketing afiliados etico rel sponsored aviso amazon seo',
+    youtubeSearchQuery: 'monetizar web nicho productos digitales propios patrocinios seo',
     quiz: {
-      question: '¿Qué atributos HTML deben acompañar a los enlaces de afiliación?',
+      question: '¿Qué ventaja ofrece monetizar una web con productos propios o patrocinios directos frente a redes publicitarias de terceros?',
       options: [
-        'Ninguno en especial',
-        'rel="sponsored nofollow noopener" junto con un aviso visible de afiliación',
-        'rel="canonical" en enlaces salientes',
+        'Control directo del precio, mayor margen por visita y cero scripts externos que degraden la velocidad',
+        'Obliga al usuario a instalar extensiones en el navegador',
+        'Elimina la necesidad de revisar datos',
       ],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Cumple las directrices de buscadores y protege la transparencia con el usuario.',
+        'Un recurso propio bien alineado ofrece mayor retorno por visitante manteniendo una experiencia rápida y sobria.',
     },
-    keywords: ['web', 'afiliación', 'affiliate', 'amazon', 'enlaces', 'seo'],
+    keywords: ['web', 'monetización', 'productos digitales', 'patrocinios', 'seo'],
     defaultExecHours: 3,
     defaultReviewHours: 2,
   },
@@ -335,27 +335,27 @@ Fecha de verificación manual: [AAAA-MM-DD]`,
     title: 'Acotar una Micro-App Enfocada en un Problema Repetitivo',
     seoQuestion: '¿Cómo crear micro apps y herramientas web con IA que atraigan usuarios sin complejidad SaaS?',
     directAnswer:
-      'Diseña utilidades de una sola pantalla —calculadoras, conversores, planificadores o validadores— que ahorren 10 minutos en una tarea recurrente sin exigir registro.',
+      'Diseña utilidades de una sola pantalla —simuladores, conversores, planificadores o validadores— que ahorren 10 minutos en una tarea recurrente sin exigir registro.',
     deepExplanation:
       'Intentar lanzar un SaaS completo con usuarios, pagos y 20 pantallas frena la mayoría de proyectos. Una micro-herramienta directa entrega valor en menos de 5 segundos tras cargar.',
     steps: [
       'Localiza una hoja de cálculo o fórmula que un gremio o estudiante repita cada semana.',
       'Define una especificación de 1 página: 3–6 entradas, 3–5 salidas claras y 1 acción de exportar/compartir.',
       'Elimina muros de registro o ventanas emergentes iniciales.',
-      'Valida búsquedas del tipo "calculadora [tarea] online" antes de programar.',
+      'Valida búsquedas del tipo "simulador [tarea] online" antes de programar.',
     ],
     templateTitle: 'Especificación de Micro-App en 1 Página',
     templateContent: `Nombre: [HERRAMIENTA]
-Usuario y tarea semanal: [Quién + cálculo recurrente]
+Usuario y tarea semanal: [Quién + escenario recurrente]
 Entradas (máx. 6): [Campo 1, Campo 2, Campo 3]
 Salidas (tabular-nums): [Métrica principal, Margen, Estado]
 Persistencia sin servidor: [localStorage + hash #e= + Impresión]
-Monetización compatible: [AdSense sin CLS / Afiliación contextual]`,
-    youtubeSearchQuery: 'crear micro aplicaciones web calculadoras trafico seo',
+Monetización compatible: [Patrocinios directos / Licencias B2B / Packs pro]`,
+    youtubeSearchQuery: 'crear micro aplicaciones web simuladores trafico seo',
     quiz: {
       question: '¿Por qué suelen captar mejor tráfico orgánico las micro-apps sin registro obligatorio?',
       options: [
-        'El usuario prueba y resuelve su cálculo en segundos, aumentando favoritos y compartidos',
+        'El usuario prueba y resuelve su escenario en segundos, aumentando favoritos y compartidos',
         'Los buscadores priorizan muros de inicio de sesión',
         'Exigen mantener cinco bases de datos',
       ],
@@ -363,7 +363,7 @@ Monetización compatible: [AdSense sin CLS / Afiliación contextual]`,
       explanation:
         'La utilidad inmediata sin fricción impulsa enlaces naturales y recurrencia.',
     },
-    keywords: ['app', 'micro-app', 'calculadora', 'herramienta', 'utilidad', 'alcance'],
+    keywords: ['app', 'micro-app', 'simulador', 'herramienta', 'utilidad', 'alcance'],
     defaultExecHours: 4,
     defaultReviewHours: 2,
   },
@@ -376,9 +376,9 @@ Monetización compatible: [AdSense sin CLS / Afiliación contextual]`,
     directAnswer:
       'Apóyate en la IA durante el desarrollo para diseñar fórmulas, datos curados y código TypeScript, pero ejecuta lógica 100 % determinista en el navegador del usuario.',
     deepExplanation:
-      'Llamar a APIs de pago en cada clic arruina la rentabilidad de webs gratuitas monetizadas con display. Una SPA estática con datos curados y cálculo local escala a decenas de miles de visitas con coste casi nulo.',
+      'Llamar a APIs de pago en cada clic arruina la rentabilidad de utilidades gratuitas. Una SPA estática con datos curados y cómputo local escala a decenas de miles de visitas con coste casi nulo.',
     steps: [
-      'Traslada cálculos, filtros y validaciones a funciones puras en TypeScript.',
+      'Traslada simulaciones, filtros y validaciones a funciones puras en TypeScript.',
       'Empaqueta bases de conocimiento curadas de forma estática en lugar de consultar LLMs en tiempo real.',
       'Guarda progreso y notas en localStorage con saneamiento ante JSON inválido.',
       'Aplica tabular-nums en cifras y porcentajes para evitar saltos horizontales al editar.',
@@ -399,7 +399,7 @@ Monetización compatible: [AdSense sin CLS / Afiliación contextual]`,
       ],
       correctIndex: 0,
       explanation:
-        'Sin coste marginal por consulta, los ingresos por display o afiliación mantienen rentabilidad positiva.',
+        'Sin coste marginal por consulta, los ingresos por patrocinios o licencias mantienen rentabilidad positiva.',
     },
     keywords: ['app', 'client-side', 'api', 'arquitectura', 'determinista', 'typescript'],
     defaultExecHours: 8,
@@ -456,7 +456,7 @@ Monetización compatible: [AdSense sin CLS / Afiliación contextual]`,
     steps: [
       'Serializa vía, lección, progreso e idioma en base64 seguro bajo #e=.',
       'Añade botones de Copiar Enlace y Compartir en WhatsApp (wa.me/?text=...).',
-      'Oculta menús, buscador y anuncios en @media print dejando visible el plan, pasos, SVG y notas.',
+      'Oculta menús, buscador y botones en @media print dejando visible el plan, pasos, SVG y notas.',
       'Ofrece Exportar/Importar JSON para guardar copias locales de proyectos.',
     ],
     templateTitle: 'Especificación de Compartición e Impresión',
@@ -465,8 +465,8 @@ Botones:
 - Copiar enlace exacto (confirmación visual sin alert())
 - Compartir por WhatsApp (wa.me)
 Impresión (@media print):
-- Ocultar cabecera, buscador, AdSense y botones
-- Imprimir título, esquema SVG, pasos, calculadora y notas`,
+- Ocultar cabecera, buscador y botones de acción
+- Imprimir título, esquema SVG, pasos, simulador y notas`,
     youtubeSearchQuery: 'compartir estado url hash whatsapp media print css spa',
     quiz: {
       question: '¿Cómo impulsa el crecimiento orgánico el uso de hashes #e= sin servidor?',
@@ -741,7 +741,7 @@ Responde "PILOTO" y te envío el temario de 4 puntos.`,
       'Muchos freelance pierden dinero porque cuentan solo 20 minutos de prompt y olvidan 3 horas de reuniones, contraste de datos, cambios de formato y gestión.',
     steps: [
       'Cronometra tus primeras 3 entregas completas (reunión, borrador, QA humano, cambios y facturación).',
-      'Introduce las cifras reales en la Calculadora de Viabilidad de EarnAICue.',
+      'Introduce las cifras reales en el Simulador de Viabilidad de EarnAICue.',
       'Fija una tarifa mínima por hora efectiva; si un paquete cae por debajo, sube precio o limita revisiones.',
       'Incluye por escrito la tarifa de extras antes de empezar.',
     ],

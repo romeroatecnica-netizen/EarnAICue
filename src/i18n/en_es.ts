@@ -2,29 +2,29 @@ import type {UiDictionary} from '@/src/i18n/types';
 
 export const EN_DICT: UiDictionary = {
   metaTitle:
-    'EarnAICue — How to Make Money with AI: 5 Specialized Tracks, Step-by-Step Tutorials & High-Demand SEO Guide',
+    'EarnAICue — Practical AI Monetization Guide: 5 Specialized Tracks, Tutorials & Margin Simulator',
   metaDescription:
-    'Learn how to make money with AI realistically across 5 specialized tracks: AI books & guides, niche SEO websites & AdSense, client-side micro-apps, B2B workflow audits, and freelance consulting.',
+    'Structured learning path and margin simulator across 5 verifiable AI monetization tracks: books and practical guides, niche SEO websites, client-side micro-apps, B2B workflow audits, and productized freelance services.',
   navTracks: '5 Tracks',
-  navCalculator: 'Margin Calculator',
-  navGuide: 'SEO Guide',
+  navSimulator: 'Margin Simulator',
+  navGuide: 'Editorial Guide',
   navFaq: 'FAQ',
-  heroTitle: 'How to Make Money with AI Across 5 Practical, Verifiable Tracks',
+  heroTitle: 'How to Build Verifiable Income with AI Across 5 Practical Tracks',
   heroSubtitle:
-    '20 step-by-step tutorials, copy-ready prompts and SOPs, local progress tracking, and realistic margin math for books, niche websites, client-side micro-apps, B2B workflows, and freelance services.',
+    '20 step-by-step tutorials, copy-ready templates and checklists, local progress tracking, and a realistic margin simulator for books, niche websites, client-side micro-apps, B2B workflows, and freelance services.',
   heroPrimaryCta: 'Start Track 1',
-  heroSecondaryCta: 'Estimate Margin',
+  heroSecondaryCta: 'Open Margin Simulator',
   svgLeftTitle: '5 AI Income Tracks',
   svgLeftSub: 'Books · Sites · Apps · Business · Services',
-  svgCenterTitle: 'Step-by-Step Tutorials, Templates & Margin Math',
-  svgCenterSub: '20 Lessons · Checklists · Viability Calculator',
+  svgCenterTitle: 'Tutorials, Templates & Margin Simulation',
+  svgCenterSub: '20 Lessons · Checklists · Scenario Comparator',
   svgRightTitle: 'Local Progress & WhatsApp Share Link',
   svgRightSub: 'localStorage · JSON Export · #e= Hash',
-  svgCaption: 'Client-side workflow architecture: zero backend, zero paid AI runtime calls.',
+  svgCaption: '100% client-side workflow architecture: zero backend, zero paid API calls.',
   workspaceHeading: 'Specialized AI Income Curriculum (5 Tracks · 20 Lessons)',
   overallProgressLabel: 'Course Progress',
   lessonsUnit: 'lessons',
-  searchPlaceholder: 'Search lessons (e.g. book, seo, app, client, pricing, adsense)...',
+  searchPlaceholder: 'Search lessons (e.g. book, seo, app, client, pricing, workflow)...',
   searchClear: 'Clear',
   searchResultsLabel: 'Matching lessons',
   noSearchResults: 'No lessons match that keyword. Try "book", "seo", "app", "business", or "price".',
@@ -62,10 +62,10 @@ export const EN_DICT: UiDictionary = {
   notesTitle: 'Local Action Notes (Saved in Browser)',
   notesPlaceholder: 'Write your niche angle, target client list, pricing draft, or verification checklist...',
   notesSavedHint: 'Saved automatically in localStorage and included in JSON export & print.',
-  calcTitle: 'Project Viability & Margin Estimator',
+  calcTitle: 'Project Viability & Margin Simulator',
   calcSubtitle:
-    'Model realistic build time, human QA hours, tool overhead, and target pricing before committing to a product or client offer.',
-  calcLoadPreset: 'Load Track Preset',
+    'Simulate realistic build time, human QA hours, tool overhead, and target pricing before committing to a product or client offer.',
+  calcLoadPreset: 'Load Track Baseline',
   calcExecHours: 'Execution / Build Hours',
   calcReviewHours: 'Human QA & Editing Hours',
   calcToolCost: 'Monthly Tool & Hosting Cost ($)',
@@ -80,168 +80,50 @@ export const EN_DICT: UiDictionary = {
   calcStatusTight: 'Tight Margin — Reduce scope creep, raise price, or reuse templates',
   calcStatusNegative: 'Negative Margin — Tool costs exceed revenue; restructure offer',
   calcDisclaimer:
-    'Educational estimate only. Does not account for taxes, payment processor fees, ad spend, or marketplace commissions.',
-  adLabel: 'Sponsored Placement (Reserved Fixed Height — Zero CLS)',
-  guideTitle: 'Complete SEO Guide: Making Money with AI Without Hype or Empty Content',
+    'Educational simulation only. Does not account for taxes, payment processor fees, ad spend, or marketplace commissions.',
+  guideTitle: 'Complete Editorial Guide: Making Money with AI Without Hype or Empty Content',
   guideIntro:
-    'Practical answers to the highest-intent questions around creating books, monetizing SEO sites and micro-apps, selling B2B workflows, and protecting quality.',
+    'Practical answers to the highest-intent questions around creating books, building SEO sites and micro-apps, selling B2B workflows, and protecting quality.',
   comparisonTitle: 'Side-by-Side Comparison of the 5 AI Monetization Tracks',
   colTrack: 'Track',
   colTimeframe: 'Typical Validation Window',
   colStartupCost: 'Startup Tooling Cost',
   colSkillFocus: 'Core Human Skill',
   colMonetization: 'Primary Revenue Mechanism',
-  seoSections: [
-    {
-      id: 'fit-profile',
-      question: 'Which AI monetization track fits your profile, available time, and skills?',
-      lead: 'Choosing the right model depends on whether you prefer upfront asset creation (books, websites, micro-apps) or immediate cashflow from solving specific business problems (B2B workflows and freelance packages).',
-      paragraphs: [
-        'If you have strong subject-matter experience and enjoy structured writing, Track 1 (Books & Practical Guides) lets you turn a concrete problem into a permanent digital or print asset without client meetings. If you understand search intent and patience, Track 2 (Niche Websites, SEO, Display & Affiliate) compounds over 4 to 9 months when paired with genuine calculators or reference tables.',
-        'If you like building focused utilities, Track 3 (Client-Side Micro-Apps) avoids recurring AI API bills by executing deterministic logic right in the user browser. For faster cashflow with zero audience required, Track 4 (B2B Operational Workflows) and Track 5 (Productized Freelance Services) monetize measurable hours saved for small businesses.',
-      ],
-    },
-    {
-      id: 'books-value',
-      question: 'How do you create books and guides with AI that deliver real value instead of generic filler?',
-      lead: 'Readers immediately spot and refund unedited AI prose. High-retention books solve one narrow, urgent problem using verified facts, step-by-step checklists, and human editorial judgment.',
-      paragraphs: [
-        'Start by auditing verified pain points in niche forums, 2-star reviews of existing books, and specific regulatory or technical questions. Use AI as an outlining and drafting assistant—never as an unsupervised author.',
-        'Every chapter must pass three manual gates: factual verification against primary sources, removal of repetitive filler transitions, and addition of concrete worked examples, templates, or worksheets that readers cannot get from a generic prompt.',
-      ],
-      bullets: [
-        'Define a sharp reader outcome (who it is for and what decision or task they complete).',
-        'Verify every statistic, legal note, or technical command manually before formatting.',
-        'Disclose AI assistance honestly where required by publishing platforms and protect original illustrations/covers.',
-      ],
-    },
-    {
-      id: 'web-seo-ux',
-      question: 'How do you monetize websites and micro-apps with AI without hurting UX or SEO?',
-      lead: 'Search engines and users reward pages that resolve the query quickly with original utilities, fast load times, and stable layouts free of intrusive ad shifts.',
-      paragraphs: [
-        'Instead of publishing hundreds of thin AI summaries, cluster each topic around a primary answer, a structured comparison, and a deterministic browser utility (calculator, planner, or checklist). Fast static builds on edge CDNs keep Core Web Vitals green.',
-        'Reserve explicit min-height containers for Google AdSense blocks so ads never push buttons or text while loading (zero CLS). Pair display monetization with contextual affiliate recommendations that genuinely match the workflow and carry rel="sponsored nofollow noopener" disclosures.',
-      ],
-    },
-    {
-      id: 'b2b-packaging',
-      question: 'How do you package AI solutions and workflows for SMEs and B2B clients?',
-      lead: 'Small and mid-sized businesses rarely buy "AI prompts"—they buy fewer manual errors, faster customer replies, and standardized reporting that saves measurable staff hours.',
-      paragraphs: [
-        'Audit one bottleneck first (support triage, proposal drafting, spreadsheet cleanup, or SOP documentation). Measure the baseline minutes per week and error rate, then deliver a documented workflow kit with strict data-privacy rules.',
-        'Price based on the delivered scope and verified weekly time savings rather than vague technology buzzwords, and include a human review checklist so the team stays accountable for final outputs.',
-      ],
-    },
-    {
-      id: 'avoid-scams',
-      question: 'How do you avoid scams, AI hallucinations, and unrealistic get-rich-quick claims?',
-      lead: 'Any course or tool promising automated passive income overnight without editing, validation, or distribution is selling hype rather than a durable business model.',
-      paragraphs: [
-        'Treat every AI output as a draft produced by a fast but unreliable junior assistant. Never publish medical, legal, financial, or safety instructions without qualified verification.',
-        'Calculate true unit economics including your review hours, hosting/tooling costs, platform fees, and realistic conversion rates before scaling production.',
-      ],
-    },
-  ],
+  seoSections: [],
   faqTitle: 'Frequently Asked Questions',
-  faqs: [
-    {
-      id: 'faq-no-code',
-      question: 'Can I start making money with AI without coding or paid API subscriptions?',
-      answer:
-        'Yes. Tracks 1, 4, and 5 (practical guides, B2B SOP/documentation audits, and productized freelance services) require zero coding and can start with free or single-seat tiers. Even Track 3 micro-apps can run 100% deterministically in the browser without ongoing AI API billing.',
-    },
-    {
-      id: 'faq-adsense-cls',
-      question: 'How does EarnAICue prevent AdSense layout shifts (CLS)?',
-      answer:
-        'Every ad container reserves a fixed minimum height via CSS and sits cleanly between major sections—never overlaid on tutorials, copy buttons, SVG diagrams, or interactive calculators—and is hidden automatically during printing.',
-    },
-    {
-      id: 'faq-youtube',
-      question: 'Why does each lesson provide a YouTube search link and a local video field instead of fixed videos?',
-      answer:
-        'Hardcoded third-party video IDs frequently break or become outdated. Safe YouTube search links let you browse current tutorials immediately, and the local embed box lets you paste and test any verified YouTube video ID inside your browser.',
-    },
-    {
-      id: 'faq-privacy',
-      question: 'Where are my completed lessons, notes, and calculator numbers stored?',
-      answer:
-        'Everything runs 100% client-side in your browser localStorage. Nothing is sent to a backend server. You can export a JSON backup anytime or encode your active track and progress into a shareable #e= URL hash.',
-    },
-    {
-      id: 'faq-legal',
-      question: 'Are AI-generated books and websites safe from copyright or spam penalties?',
-      answer:
-        'Quality and originality depend on human direction, source verification, substantive editing, and transparent platform compliance. Unedited mass-generated content risks search demotion and marketplace rejection.',
-    },
-    {
-      id: 'faq-income',
-      question: 'Does completing these 20 lessons guarantee a specific monthly income?',
-      answer:
-        'No. EarnAICue is an educational curriculum and planning tool. Earnings depend on market demand, niche selection, human execution quality, and consistent distribution.',
-    },
-  ],
-  affiliateTitle: 'Recommended Workspace & Reference Gear',
-  affiliateSubtitle:
-    'Practical books and ergonomic tools for structured research, client calls, and focused editorial work.',
-  affiliateDisclosure:
-    'Affiliate disclosure: As an Amazon Associate (tag: bastelar-21), we may earn a small commission from qualifying searches at no extra cost to you.',
-  affiliateCta: 'View on Amazon',
-  affiliateItems: [
-    {
-      title: 'Business Models, B2B Sales & SEO Books',
-      description: 'Foundational reading on unit economics, organic search strategy, and consultative B2B selling.',
-      query: 'libros modelos de negocio seo ventas b2b',
-    },
-    {
-      title: 'Planning Notebooks, Agendas & Desk Whiteboards',
-      description: 'Analog planning pads and whiteboards for mapping topical clusters, book outlines, and client sprints.',
-      query: 'libreta planificacion agenda pizarra escritorio',
-    },
-    {
-      title: 'USB Microphones & Webcams for Client Calls',
-      description: 'Clear audio and video hardware for B2B discovery audits, micro-course recording, and workshops.',
-      query: 'microfono usb webcam reuniones formacion',
-    },
-    {
-      title: 'Ergonomic Keyboards & Laptop Stands',
-      description: 'Posture-friendly input gear for sustained writing, editing, and spreadsheet analysis sessions.',
-      query: 'teclado ergonomico soporte portatil escritorio',
-    },
-  ],
+  faqs: [],
   transparentNoticeTitle: 'Transparent Educational Notice',
   transparentNoticeText:
-    '100% client-side AI monetization course across 5 specialized tracks, step-by-step tutorials, and project margin estimator. Educational purposes only — income examples are illustrative and not a guarantee of earnings. All progress, calculations, notes, and shared links run locally in your browser without a backend or AI API calls.',
-  footerSummary: 'EarnAICue — 100% Client-Side Educational Platform for Realistic AI Monetization.',
-  footerCanonicalLabel: 'Canonical URL',
+    '100% client-side AI monetization learning path across 5 specialized tracks, step-by-step tutorials, and project margin simulator. Educational purposes only — income examples are illustrative and not a guarantee of earnings. All progress, simulations, notes, and shared links run locally in your browser without a backend or API calls.',
+  footerSummary: '100% client-side learning path and margin simulator inside the bastelar.com ecosystem.',
 };
 
 export const ES_DICT: UiDictionary = {
   metaTitle:
-    'EarnAICue — Cómo Ganar Dinero con IA: 5 Vías Prácticas, Tutoriales Paso a Paso y Guía SEO',
+    'EarnAICue — Guía Práctica de Monetización con IA: 5 Vías, Tutoriales y Simulador de Margen',
   metaDescription:
-    'Aprende cómo ganar dinero con IA de forma realista en 5 vías concretas: libros y guías con IA, webs nicho SEO y AdSense, micro-apps sin API, flujos para pymes y servicios freelance.',
+    'Recorrido estructurado y simulador de margen en 5 vías verificables: libros y guías con IA, webs nicho SEO, micro-apps sin API, flujos para pymes y servicios freelance.',
   navTracks: '5 Vías',
-  navCalculator: 'Calculadora',
-  navGuide: 'Guía SEO',
+  navSimulator: 'Simulador',
+  navGuide: 'Guía Editorial',
   navFaq: 'Preguntas',
-  heroTitle: 'Cómo Ganar Dinero con IA en 5 Vías Prácticas y Verificables',
+  heroTitle: 'Cómo Construir Ingresos Verificables con IA en 5 Vías Prácticas',
   heroSubtitle:
-    '20 lecciones paso a paso, plantillas copiables, seguimiento local de progreso y calculadora de margen real para libros, webs SEO, micro-apps, flujos B2B y servicios freelance.',
+    '20 lecciones paso a paso, plantillas copiables, seguimiento local de progreso y simulador de margen real para libros, webs SEO, micro-apps, flujos B2B y servicios freelance.',
   heroPrimaryCta: 'Empezar Vía 1',
-  heroSecondaryCta: 'Calcular Margen',
+  heroSecondaryCta: 'Abrir Simulador',
   svgLeftTitle: '5 Vías de Ingresos con IA',
   svgLeftSub: 'Libros · Webs · Apps · Empresas · Servicios',
-  svgCenterTitle: 'Tutoriales Paso a Paso, Plantillas y Margen',
-  svgCenterSub: '20 Lecciones · Checklists · Calculadora Local',
+  svgCenterTitle: 'Tutoriales, Plantillas y Simulación de Margen',
+  svgCenterSub: '20 Lecciones · Checklists · Comparador Local',
   svgRightTitle: 'Progreso Local y Enlace por WhatsApp',
   svgRightSub: 'localStorage · Exportar JSON · Hash #e=',
-  svgCaption: 'Arquitectura 100 % client-side: sin backend ni llamadas a APIs de pago en ejecución.',
+  svgCaption: 'Arquitectura 100 % client-side: sin backend ni llamadas a APIs externas.',
   workspaceHeading: 'Plan Formativo por Vías Especializadas (5 Vías · 20 Lecciones)',
   overallProgressLabel: 'Progreso Total',
   lessonsUnit: 'lecciones',
-  searchPlaceholder: 'Buscar lecciones (ej. libro, web, app, empresa, seo, afiliación, precio, cliente)...',
+  searchPlaceholder: 'Buscar lecciones (ej. libro, web, app, empresa, seo, precio, cliente)...',
   searchClear: 'Limpiar',
   searchResultsLabel: 'Lecciones encontradas',
   noSearchResults: 'No hay lecciones con esa palabra. Prueba "libro", "seo", "app", "empresa" o "precio".',
@@ -258,7 +140,7 @@ export const ES_DICT: UiDictionary = {
   trackProgressLabel: 'Progreso de la Vía',
   trackYoutubeLabel: 'Búsqueda curada en YouTube de esta vía',
   lessonPrefix: 'Lección',
-  seoQuestionLabel: 'Pregunta SEO Resuelta',
+  seoQuestionLabel: 'Pregunta Clave Resuelta',
   directAnswerLabel: 'Respuesta Directa',
   deepMechanismLabel: 'Mecanismo de Valor y Ejecución Real',
   markCompleteLabel: 'Marcar Lección Completada',
@@ -279,10 +161,10 @@ export const ES_DICT: UiDictionary = {
   notesTitle: 'Notas de Proyecto (Guardadas en el Navegador)',
   notesPlaceholder: 'Anota tu nicho, lista de clientes objetivo, borrador de precio o checklist de revisión...',
   notesSavedHint: 'Se guarda automáticamente en localStorage y se incluye en JSON e impresión.',
-  calcTitle: 'Calculadora Local de Viabilidad, Tarifa y Margen',
+  calcTitle: 'Simulador Local de Viabilidad, Tarifa y Margen',
   calcSubtitle:
-    'Estima horas reales de creación, revisión humana, coste mensual de herramientas y precio objetivo antes de producir o cotizar.',
-  calcLoadPreset: 'Cargar Ejemplo de Vía',
+    'Simula horas reales de creación, revisión humana, coste mensual de herramientas y precio objetivo antes de producir o presupuestar.',
+  calcLoadPreset: 'Cargar Escenario de Vía',
   calcExecHours: 'Horas de Ejecución / Creación',
   calcReviewHours: 'Horas de Revisión Humana y QA',
   calcToolCost: 'Coste Mensual de Herramientas ($)',
@@ -297,139 +179,21 @@ export const ES_DICT: UiDictionary = {
   calcStatusTight: 'Margen Ajustado — Acota alcance, sube tarifa o estandariza plantillas',
   calcStatusNegative: 'Margen Negativo — Los costes superan al ingreso; replantea la oferta',
   calcDisclaimer:
-    'Cálculo educativo orientativo. No incluye impuestos, comisiones de pasarela, publicidad ni comisiones de marketplaces.',
-  adLabel: 'Espacio Publicitario Reservado (Altura Fija — Sin CLS)',
-  guideTitle: 'Guía SEO Completa: Cómo Ganar Dinero con IA Sin Humo ni Relleno',
+    'Simulación educativa orientativa. No incluye impuestos, comisiones de pasarela, publicidad ni comisiones de plataformas.',
+  guideTitle: 'Guía Editorial Completa: Cómo Ganar Dinero con IA Sin Humo ni Relleno',
   guideIntro:
-    'Respuestas directas a las consultas más buscadas sobre crear libros, monetizar webs y micro-apps, vender soluciones a pymes y evitar promesas irreales.',
+    'Respuestas directas a las consultas más buscadas sobre crear libros, estructurar webs y micro-apps, vender soluciones a pymes y evitar promesas irreales.',
   comparisonTitle: 'Comparativa Práctica de las 5 Vías de Monetización con IA',
   colTrack: 'Vía',
   colTimeframe: 'Plazo Típico de Validación',
   colStartupCost: 'Coste Inicial en Herramientas',
   colSkillFocus: 'Habilidad Humana Clave',
   colMonetization: 'Mecanismo Principal de Ingreso',
-  seoSections: [
-    {
-      id: 'fit-profile',
-      question: '¿Qué vía encaja mejor según tu perfil, tiempo disponible y conocimientos?',
-      lead: 'Elegir bien depende de si prefieres construir activos propios a medio plazo (libros, webs, micro-apps) o generar caja más rápido resolviendo cuellos de botella concretos en pymes y clientes.',
-      paragraphs: [
-        'Si dominas un tema concreto y prefieres trabajar sin reuniones comerciales, la Vía 1 (Libros y Guías Prácticas) te permite empaquetar soluciones verificadas. Si entiendes el SEO y tienes paciencia de 4 a 9 meses, la Vía 2 (Webs Nicho, Afiliación y Display) combina contenido útil con utilidades web.',
-        'Si te atrae crear herramientas simples que no dependan de APIs de pago, la Vía 3 (Micro-Apps Client-Side) ofrece costes mínimos. Y si buscas ingresos directos a corto plazo sin esperar tráfico orgánico, las Vías 4 (Flujos B2B) y 5 (Servicios Freelance Acotados) monetizan horas ahorradas medibles.',
-      ],
-    },
-    {
-      id: 'books-value',
-      question: '¿Cómo hacer libros y guías con IA que aporten valor real y no parezcan relleno genérico?',
-      lead: 'Los lectores detectan y devuelven al instante el texto automático repetitivo. Una guía rentable resuelve un problema acotado con datos verificados, pasos ejecutables y criterio editorial humano.',
-      paragraphs: [
-        'Investiga dudas reales en reseñas de 2 estrellas, foros técnicos y consultas frecuentes antes de escribir el índice. Usa la IA para estructurar y acelerar borradores, nunca para publicar sin editar.',
-        'Aplica tres filtros manuales en cada capítulo: verificación de cifras o normas en fuentes primarias, eliminación de muletillas vacías e inclusión de ejemplos reales, plantillas o tablas prácticas.',
-      ],
-      bullets: [
-        'Define una promesa concreta (qué tarea o decisión resuelve el lector al terminar).',
-        'Comprueba datos, fórmulas o requisitos legales antes de maquetar.',
-        'Cuida portada, tipografía y transparencia sobre uso de IA según las reglas de cada plataforma.',
-      ],
-    },
-    {
-      id: 'web-seo-ux',
-      question: '¿Cómo monetizar webs y apps con IA sin romper la experiencia de usuario ni el SEO?',
-      lead: 'Google y los usuarios premian páginas rápidas que resuelven la intención de búsqueda al primer vistazo, con herramientas reales y bloques publicitarios estables sin saltos visuales.',
-      paragraphs: [
-        'En lugar de publicar cientos de artículos genéricos, combina una respuesta clara con una calculadora, checklist o comparativa interactiva ejecutada en el navegador.',
-        'Reserva altura mínima fija (min-height) en tus bloques de Google AdSense para mantener el CLS en cero y utiliza afiliación contextual relevante con rel="sponsored nofollow noopener" y aviso visible.',
-      ],
-    },
-    {
-      id: 'b2b-packaging',
-      question: '¿Cómo empaquetar soluciones y productos de IA para empresas y clientes?',
-      lead: 'Las pymes no compran "prompts sueltos": compran menos errores administrativos, respuestas más rápidas y procesos documentados que ahorran horas semanales medibles.',
-      paragraphs: [
-        'Empieza diagnosticando un único cuello de botella (clasificación de correos, presupuestos, limpieza de hojas de cálculo o manuales internos) y cuantifica el tiempo semanal actual.',
-        'Presenta propuestas cerradas por entregable, con reglas claras de confidencialidad de datos y revisión humana obligatoria.',
-      ],
-    },
-    {
-      id: 'avoid-scams',
-      question: '¿Cómo evitar estafas, alucinaciones y promesas irreales de ingresos rápidos?',
-      lead: 'Desconfía de cualquier sistema que prometa ingresos pasivos automáticos sin validación comercial, revisión técnica ni cálculo de márgenes.',
-      paragraphs: [
-        'Trata cada salida de IA como un borrador sujeto a auditoría. Nunca publiques recomendaciones médicas, legales o financieras sin contraste profesional.',
-        'Calcula siempre tus horas reales de edición, soporte, herramientas e impuestos antes de asumir que un producto es rentable.',
-      ],
-    },
-  ],
+  seoSections: [],
   faqTitle: 'Preguntas Frecuentes',
-  faqs: [
-    {
-      id: 'faq-no-code',
-      question: '¿Cómo ganar dinero con IA sin invertir mucho dinero ni saber programar?',
-      answer:
-        'Las vías de guías prácticas (Vía 1), auditorías de procesos y documentación para pymes (Vía 4) y servicios freelance acotados (Vía 5) no exigen programar y pueden validarse antes de contratar herramientas caras.',
-    },
-    {
-      id: 'faq-adsense-cls',
-      question: '¿Cómo evita EarnAICue que AdSense provoque saltos de diseño (CLS)?',
-      answer:
-        'Cada bloque reservado fija una altura mínima estable y se coloca únicamente entre grandes secciones, nunca encima de tutoriales, botones de copia, el esquema SVG ni la calculadora.',
-    },
-    {
-      id: 'faq-youtube',
-      question: '¿Por qué hay enlaces de búsqueda en YouTube y un campo local para probar IDs?',
-      answer:
-        'Así evitamos enlaces rotos o vídeos inventados: puedes abrir búsquedas seguras actualizadas en YouTube y, si encuentras un tutorial válido, pegar su ID para verlo embebido localmente.',
-    },
-    {
-      id: 'faq-privacy',
-      question: '¿Dónde se guardan mi progreso, notas y cálculos?',
-      answer:
-        'Todo se guarda localmente en tu navegador (localStorage). No hay servidor propio ni envío de datos. Puedes exportar o importar un archivo JSON o compartir tu avance mediante el hash #e=.',
-    },
-    {
-      id: 'faq-legal',
-      question: '¿Puedo tener problemas de derechos o penalización SEO al usar IA?',
-      answer:
-        'El riesgo aparece cuando se publica relleno sin revisión humana ni valor diferencial. Verificar fuentes, aportar estructura propia y respetar las normas de cada plataforma evita bloqueos.',
-    },
-    {
-      id: 'faq-income',
-      question: '¿Completar las 20 lecciones garantiza ingresos automáticos?',
-      answer:
-        'No. Es una plataforma educativa y de planificación. Los resultados reales dependen de la demanda del nicho, la calidad humana del entregable y tu constancia comercial.',
-    },
-  ],
-  affiliateTitle: 'Recursos y Equipamiento Recomendado',
-  affiliateSubtitle:
-    'Selección práctica de libros, material de planificación y periféricos para investigar, redactar y atender clientes.',
-  affiliateDisclosure:
-    'Aviso de afiliación: como afiliado de Amazon (tag: bastelar-21), podemos obtener una pequeña comisión por búsquedas cualificadas sin coste adicional para ti.',
-  affiliateCta: 'Ver en Amazon',
-  affiliateItems: [
-    {
-      title: 'Libros sobre Modelos de Negocio, Ventas B2B y SEO',
-      description: 'Lecturas prácticas sobre economía de proyectos, posicionamiento orgánico y venta consultiva.',
-      query: 'libros modelos de negocio seo ventas b2b',
-    },
-    {
-      title: 'Libretas de Planificación, Agendas y Pizarras',
-      description: 'Material físico para estructurar índices de libros, clusters SEO y flujos de trabajo.',
-      query: 'libreta planificacion agenda pizarra escritorio',
-    },
-    {
-      title: 'Micrófonos USB y Webcams para Clientes y Formación',
-      description: 'Audio e imagen nítidos para reuniones de diagnóstico B2B, talleres y micro-cursos.',
-      query: 'microfono usb webcam reuniones formacion',
-    },
-    {
-      title: 'Teclados y Soportes Ergonómicos de Trabajo',
-      description: 'Comodidad postural para sesiones prolongadas de redacción, auditoría y análisis.',
-      query: 'teclado ergonomico soporte portatil escritorio',
-    },
-  ],
+  faqs: [],
   transparentNoticeTitle: 'Aviso Transparente',
   transparentNoticeText:
-    '100% client-side AI monetization course across 5 specialized tracks, step-by-step tutorials, and project margin estimator. Educational purposes only — income examples are illustrative and not a guarantee of earnings. All progress, calculations, notes, and shared links run locally in your browser without a backend or AI API calls.',
-  footerSummary: 'EarnAICue — Plataforma educativa 100 % client-side para monetización realista con IA.',
-  footerCanonicalLabel: 'URL Canónica',
+    'Recorrido educativo 100 % client-side en 5 vías especializadas, tutoriales paso a paso y simulador de margen de proyecto. Solo con fines formativos: los ejemplos son ilustrativos y no garantizan ingresos. Todo el progreso, las simulaciones, notas y enlaces compartidos se ejecutan localmente en tu navegador.',
+  footerSummary: 'Recorrido educativo y simulador 100 % client-side dentro del ecosistema bastelar.com.',
 };

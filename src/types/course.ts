@@ -82,9 +82,3 @@ export interface FaqEntry {
   question: string;
   answer: string;
 }
-
-export interface AffiliateItem {
-  title: string;
-  description: string;
-  query: string;
-}

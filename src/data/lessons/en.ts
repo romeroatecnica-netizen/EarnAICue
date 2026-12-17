@@ -178,23 +178,23 @@ Verified Notes:
     steps: [
       'Pick a single narrow domain (e.g., home solar sizing, small-shop packaging math, regional tax/compliance workflows).',
       'Group 15 to 25 related queries by search intent: informational guide, comparison table, and interactive utility.',
-      'Audit top-5 current SERP results manually: identify thin forums, outdated PDFs, or missing calculators you can beat.',
+      'Audit top-5 current SERP results manually: identify thin forums, outdated PDFs, or missing simulators you can beat.',
       'Sketch internal links so every supporting guide points cleanly to your core pillar page and interactive tool.',
     ],
     templateTitle: 'Topical Cluster & Intent Map Template',
     templateContent: `Core Niche Domain: [TOPIC]
 Pillar Hub URL (/guide): [Main High-Intent Query]
 Supporting Articles (Answer + Table):
-1. [How to calculate / choose X] -> links to Hub + Tool
+1. [How to estimate / choose X] -> links to Hub + Tool
 2. [X vs Y comparison with real specs] -> links to Hub
 3. [Common errors & troubleshooting checklist] -> links to Hub
-Interactive Utility (/calculator): [Solves exact math for user]`,
+Interactive Utility (/simulator): [Solves exact scenario math for user]`,
     youtubeSearchQuery: 'topical authority seo site architecture niche website search intent',
     quiz: {
       question: 'Which type of query is most resilient for a niche website today?',
       options: [
         'One-sentence dictionary definitions',
-        'Decision, comparison, and calculation workflows backed by structured tables and utilities',
+        'Decision, comparison, and estimation workflows backed by structured tables and utilities',
         'Random daily celebrity news',
       ],
       correctIndex: 1,
@@ -212,7 +212,7 @@ Interactive Utility (/calculator): [Solves exact math for user]`,
     title: 'Produce Verifiable Guides Paired with Interactive Utilities',
     seoQuestion: 'How do you use AI to build SEO content that passes helpful-content quality bars?',
     directAnswer:
-      'Lead with a direct 40-word answer, back every claim with verifiable specs or worked numbers, and embed a working checklist or mini-calculator on the page.',
+      'Lead with a direct 40-word answer, back every claim with verifiable specs or worked numbers, and embed a working checklist or mini-simulator on the page.',
     deepExplanation:
       'Google evaluates helpfulness, originality, and first-hand clarity. Using AI to structure outlines and draft explanatory paragraphs works well when you supply verified measurements, custom comparison tables, and deterministic interactive widgets.',
     steps: [
@@ -226,7 +226,7 @@ Interactive Utility (/calculator): [Solves exact math for user]`,
 H1: [Clear Outcome Title]
 Above-the-Fold Answer (max 45 words): [Direct answer]
 Comparison Table Columns: [Option | Cost | Time | Best Fit | Caveat]
-Interactive Element: [Checklist / Estimator]
+Interactive Element: [Checklist / Simulator]
 Human Verification Note: [Primary source checked on YYYY-MM-DD]`,
     youtubeSearchQuery: 'helpful content seo guide format structured tables interactive tools',
     quiz: {
@@ -248,44 +248,44 @@ Human Verification Note: [Primary source checked on YYYY-MM-DD]`,
     id: 'sites-3',
     trackId: 'sites',
     order: 3,
-    title: 'Clean AdSense & Display Layout Without Hurting CLS or UX',
-    seoQuestion: 'How do you place Google AdSense ads on an AI website without destroying Core Web Vitals?',
+    title: 'Zero-CLS Layout & Clean Direct Sponsorship Placement',
+    seoQuestion: 'How do you monetize a niche website with sponsorships without hurting Core Web Vitals?',
     directAnswer:
-      'Reserve fixed min-height CSS slots between major sections, load the AdSense script asynchronously, and keep ads completely away from buttons and interactive tools.',
+      'Use lightweight static partner cards with fixed dimensions between major sections, avoid heavy third-party tracking scripts, and keep navigation and interactive tools completely unobstructed.',
     deepExplanation:
-      'Cumulative Layout Shift (CLS) spikes when an ad loads late and pushes content downward under a user’s finger. Worse, accidental clicks near buttons trigger AdSense policy warnings. Fixed-height reserved wrappers and print-hide rules solve both problems.',
+      'Cumulative Layout Shift (CLS) spikes when late-loading third-party banners push content downward under a user’s finger. Static partner cards or clean native sponsorship callouts preserve near-zero CLS, instant load speed, and high reader trust.',
     steps: [
-      'Place the official async AdSense script in <head> once with your ca-pub client ID.',
-      'Wrap each ad slot in a container with explicit min-height (e.g., 120px–250px) and neutral border/label so layout never jumps.',
-      'Position slots strictly between major content blocks—never above primary H1s, inside navbars, or adjacent to copy/submit buttons.',
-      'Add @media print { display: none } on ad wrappers and verify CLS < 0.1 in browser DevTools.',
+      'Eliminate bloated third-party ad networks that inject heavy JavaScript or cause layout jumps.',
+      'Reserve explicit dimensions and clean spacing for any direct sponsor note strictly between major content sections.',
+      'Keep primary H1s, navbars, and interactive inputs 100% free of promotional clutter.',
+      'Add @media print { display: none } on promotional wrappers and verify CLS < 0.1 in browser DevTools.',
     ],
-    templateTitle: 'Zero-CLS AdSense Container Pattern',
-    templateContent: `<!-- Reserved Fixed-Height AdSense Slot (Zero CLS, Hidden on Print) -->
+    templateTitle: 'Zero-CLS Static Sponsor Card Pattern',
+    templateContent: `<!-- Lightweight Static Partner Notice (Zero CLS, Hidden on Print) -->
 <aside
-  aria-label="Advertisement"
-  class="my-8 min-h-[140px] rounded-xl border border-slate-200 bg-white p-3 flex flex-col items-center justify-center print:hidden"
+  aria-label="Direct Partner Note"
+  class="my-8 min-h-[112px] rounded-xl border border-slate-200 bg-white p-4 flex flex-col justify-center print:hidden"
 >
-  <span class="text-[11px] text-slate-400 mb-2">Sponsored Placement</span>
-  <ins class="adsbygoogle block w-full"
-       data-ad-client="ca-pub-4319665628083464"
-       data-ad-slot="YOUR_SLOT_ID"
-       data-ad-format="auto"
-       data-full-width-responsive="true"></ins>
+  <span class="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
+    Partner Resource
+  </span>
+  <p class="mt-1 text-sm text-slate-700">
+    [Concise, relevant product or B2B tool verified by the editorial team]
+  </p>
 </aside>`,
-    youtubeSearchQuery: 'google adsense prevent cumulative layout shift cls core web vitals',
+    youtubeSearchQuery: 'core web vitals prevent cumulative layout shift cls fast static websites',
     quiz: {
-      question: 'What is the main reason to set a CSS min-height on AdSense wrapper containers?',
+      question: 'Why do lightweight static partner placements outperform heavy third-party banners for Core Web Vitals?',
       options: [
-        'To force more ads onto the screen',
-        'To reserve vertical space upfront so the page does not jump (zero CLS) when the ad renders',
-        'To bypass responsive mobile sizing',
+        'They inject more tracking scripts onto the page',
+        'They preserve instant load speed, zero layout shift (CLS), and reader trust',
+        'They disable responsive mobile sizing',
       ],
       correctIndex: 1,
       explanation:
-        'Reserving space ahead of ad load keeps text and buttons stationary, protecting both Core Web Vitals and user trust.',
+        'Avoiding late-loading external scripts keeps text and buttons stationary, protecting Core Web Vitals and user retention.',
     },
-    keywords: ['web', 'adsense', 'cls', 'display', 'ux', 'core web vitals', 'monetize'],
+    keywords: ['web', 'sponsorship', 'cls', 'ux', 'core web vitals', 'monetize'],
     defaultExecHours: 3,
     defaultReviewHours: 2,
   },
@@ -293,37 +293,37 @@ Human Verification Note: [Primary source checked on YYYY-MM-DD]`,
     id: 'sites-4',
     trackId: 'sites',
     order: 4,
-    title: 'Ethical Contextual Affiliate Links, Disclosure & Compounding',
-    seoQuestion: 'How do you monetize niche sites with affiliate links without losing reader trust?',
+    title: 'Own Digital Products, Editorial Transparency & Compounding Traffic',
+    seoQuestion: 'How do you monetize niche websites directly with your own guides and templates without eroding trust?',
     directAnswer:
-      'Recommend only tools, books, or hardware that genuinely solve the task on that page, mark every link rel="sponsored nofollow noopener", and show a clear disclosure.',
+      'Offer downloadable checklists, workbooks, or specialized spreadsheets directly tied to the guide topic, label every commercial offer transparently, and keep the core web tool free and fast.',
     deepExplanation:
-      'Aggressive popups and fake "Top 10" reviews convert poorly and erode brand authority. Contextual blocks placed after the tutorial or tool—matching exact equipment or reference books the reader actually needs—convert sustainably and stay compliant.',
+      'Depending solely on third-party commission programs leaves your margins exposed to sudden rate cuts. Pairing free, high-utility web guides with your own paid templates, reference workbooks, or newsletter sponsorships keeps 100% of customer relationships and higher unit margins.',
     steps: [
-      'Audit each tutorial page and list 2 to 4 genuine complementary books, accessories, or software tools.',
-      'Build a compact, scannable recommendation block below the main tutorial—never interrupting step-by-step instructions.',
-      'Add target="_blank" and rel="sponsored nofollow noopener" on every affiliate anchor plus your affiliate tag.',
-      'Display a plain-language affiliate disclosure directly above or inside the recommendation block.',
+      'Audit your highest-traffic tutorial pages and identify the exact spreadsheet, SOP pack, or PDF workbook readers want next.',
+      'Place a single discreet product or resource block cleanly below the main guide—never blocking step-by-step instructions.',
+      'Use explicit rel="sponsored noopener" on any paid partner links and state commercial terms in plain language.',
+      'Review conversion and refund rates quarterly so every paid resource stays updated and accurate.',
     ],
-    templateTitle: 'Compliant Contextual Affiliate Block Checklist',
-    templateContent: `[ ] Links match the exact workflow on the page (no off-topic gadgets)
-[ ] Visible disclosure placed cleanly next to recommendations
-[ ] Every link uses target="_blank" rel="sponsored nofollow noopener"
-[ ] Accurate affiliate parameter verified (e.g. ?tag=bastelar-21)
-[ ] Zero fake urgency timers or misleading "discount" claims`,
-    youtubeSearchQuery: 'ethical affiliate marketing disclosure rel sponsored seo best practices',
+    templateTitle: 'Direct Editorial Monetization Checklist',
+    templateContent: `[ ] Digital resource or partner matches the exact workflow on the page
+[ ] Clear commercial disclosure placed cleanly next to any paid offer
+[ ] Core free guide and interactive simulator remain fast and unobstructed
+[ ] Paid partner links carry target="_blank" rel="sponsored noopener"
+[ ] Zero fake urgency timers or misleading claims`,
+    youtubeSearchQuery: 'monetize niche website digital products direct sponsorships seo strategy',
     quiz: {
-      question: 'Which HTML attributes should accompany contextual affiliate links for search compliance?',
+      question: 'Why is pairing a free web guide with your own digital template or direct sponsorship often more resilient than third-party ad networks?',
       options: [
-        'No attributes are needed',
-        'rel="sponsored nofollow noopener" along with a clear visible disclosure',
-        'rel="canonical" on every outbound link',
+        'It gives you direct control over pricing, higher margins, and zero layout-shifting third-party scripts',
+        'It forces every reader to install browser extensions',
+        'It removes the need for factual verification',
       ],
-      correctIndex: 1,
+      correctIndex: 0,
       explanation:
-        'Marking paid/affiliate links with sponsored and nofollow plus visible disclosure satisfies search engine and consumer transparency rules.',
+        'Owning the digital product or direct sponsor relationship yields higher margins per visitor while keeping the site fast and trustworthy.',
     },
-    keywords: ['web', 'affiliate', 'afiliación', 'amazon', 'disclosure', 'seo', 'links'],
+    keywords: ['web', 'monetization', 'digital products', 'sponsorship', 'disclosure', 'seo'],
     defaultExecHours: 3,
     defaultReviewHours: 2,
   },
@@ -336,27 +336,27 @@ Human Verification Note: [Primary source checked on YYYY-MM-DD]`,
     title: 'Scope a Single-Purpose Micro-Tool Around One Repetitive Problem',
     seoQuestion: 'What kind of micro-apps built with AI actually attract steady users and revenue?',
     directAnswer:
-      'Build focused single-screen utilities—calculators, formatters, planners, or interactive checkers—that save 10 minutes on a recurring task without requiring logins.',
+      'Build focused single-screen utilities—simulators, formatters, planners, or interactive checkers—that save 10 minutes on a recurring task without requiring logins.',
     deepExplanation:
       'Beginners fail by trying to build full SaaS platforms with user auth, billing dashboards, and 20 screens. A sharp micro-app does one job instantly on page load: margin math, print-ready checklists, syntax checkers, or visual planners.',
     steps: [
       'Identify a spreadsheet or manual formula people search for every week in a specific trade or hobby.',
       'Write a 1-page specification: 3–6 inputs, 3–5 clear outputs, and 1 export/share action.',
       'Eliminate user accounts and onboarding modals—deliver immediate value in under 5 seconds.',
-      'Validate search volume for "[task] calculator" or "[task] planner online" before coding.',
+      'Validate search volume for "[task] simulator" or "[task] planner online" before coding.',
     ],
     templateTitle: '1-Page Micro-App Scoping Spec',
     templateContent: `Micro-App Name: [TOOL NAME]
-Target User & Recurring Task: [Who + exact weekly calculation/task]
+Target User & Recurring Task: [Who + exact weekly scenario/task]
 Inputs (max 6): [Input 1, Input 2, Input 3...]
 Outputs (tabular-nums): [Primary Metric, Secondary Metric, Status]
 Zero-Backend Persistence: [localStorage + #state= URL hash + Print]
-Monetization Fit: [Zero-CLS AdSense / Contextual Affiliate / Pro Export]`,
-    youtubeSearchQuery: 'how to build profitable micro web tools calculators seo traffic',
+Monetization Fit: [Direct Sponsorship / B2B Licensing / Pro Export]`,
+    youtubeSearchQuery: 'how to build profitable micro web tools simulators seo traffic',
     quiz: {
       question: 'Why do single-purpose micro-apps without mandatory signup often outperform complex SaaS MVPs for organic traffic?',
       options: [
-        'Users can test and finish the calculation in seconds, increasing shares, bookmarks, and return visits',
+        'Users can test and finish the scenario in seconds, increasing shares, bookmarks, and return visits',
         'Search engines rank login walls higher than open tools',
         'They require maintaining five separate databases',
       ],
@@ -364,7 +364,7 @@ Monetization Fit: [Zero-CLS AdSense / Contextual Affiliate / Pro Export]`,
       explanation:
         'Instant utility with zero friction encourages bookmarks, word-of-mouth sharing, and natural backlinks.',
     },
-    keywords: ['app', 'micro-app', 'calculator', 'utility', 'tool', 'scope', 'web'],
+    keywords: ['app', 'micro-app', 'simulator', 'utility', 'tool', 'scope', 'web'],
     defaultExecHours: 4,
     defaultReviewHours: 2,
   },
@@ -377,9 +377,9 @@ Monetization Fit: [Zero-CLS AdSense / Contextual Affiliate / Pro Export]`,
     directAnswer:
       'Use AI during development to design formulas, datasets, and UI code, then execute pure deterministic TypeScript logic locally in the user’s browser.',
     deepExplanation:
-      'Calling a paid LLM API on every user click destroys unit economics on free ad-supported tools and exposes API keys if misconfigured. Static SPAs running deterministic math, curated knowledge bases, and local storage scale to 100,000 visitors for nearly $0.',
+      'Calling a paid LLM API on every user click destroys unit economics on free tools and exposes API keys if misconfigured. Static SPAs running deterministic math, curated knowledge bases, and local storage scale to 100,000 visitors for nearly $0.',
     steps: [
-      'Move all calculations, filtering, validation, and scoring into pure TypeScript functions.',
+      'Move all simulations, filtering, validation, and scoring into pure TypeScript functions.',
       'Bundle curated reference datasets statically instead of querying external AI APIs at runtime.',
       'Store user progress, presets, and notes in localStorage with safe JSON parsing fallbacks.',
       'Format all numeric outputs with font-variant-numeric: tabular-nums so columns never jitter on input change.',
@@ -394,13 +394,13 @@ Monetization Fit: [Zero-CLS AdSense / Contextual Affiliate / Pro Export]`,
     quiz: {
       question: 'What is the biggest financial advantage of deterministic client-side micro-apps over API-wrapped tools?',
       options: [
-        'Variable API costs drop to zero per user, so ad or affiliate revenue stays net positive even on free traffic',
+        'Variable API costs drop to zero per user, so sponsorships or digital sales stay net positive even on free traffic',
         'They require expensive GPU servers to run',
         'Users must enter their own credit card before loading the page',
       ],
       correctIndex: 0,
       explanation:
-        'Zero marginal compute cost per visitor makes free-to-use calculators and educational tools cleanly profitable.',
+        'Zero marginal compute cost per visitor makes free-to-use simulators and educational tools cleanly sustainable.',
     },
     keywords: ['app', 'client-side', 'api', 'architecture', 'deterministic', 'typescript'],
     defaultExecHours: 8,
@@ -420,7 +420,7 @@ Monetization Fit: [Zero-CLS AdSense / Contextual Affiliate / Pro Export]`,
       'Audit package.json and remove unused server or SDK packages so npm install runs cleanly on Node 22/24.',
       'Test extreme user inputs (zeros, negatives, huge numbers, RTL languages, mobile viewports).',
       'Centralize CANONICAL_ORIGIN as a constant rather than reading window.location.origin.',
-      'Deploy dist/ to Cloudflare Pages, map your custom subdomain, and verify canonical + sitemap URLs.',
+      'Deploy dist/ to Cloudflare Pages, map your custom domain, and verify canonical + sitemap URLs.',
     ],
     templateTitle: 'Cloudflare Pages Pre-Deploy Audit',
     templateContent: `[ ] npm ci / npm install finishes with zero ERESOLVE peer conflicts
@@ -453,11 +453,11 @@ Monetization Fit: [Zero-CLS AdSense / Contextual Affiliate / Pro Export]`,
     directAnswer:
       'Encode the user’s active state in a shareable URL hash (#e=...), add one-click WhatsApp and copy-link buttons, and provide a clean @media print report.',
     deepExplanation:
-      'When a freelancer or student configures a plan or calculation and shares the exact #e= link via WhatsApp or email, the recipient opens the live app pre-loaded with that state—turning every shared calculation into a zero-cost acquisition loop.',
+      'When a freelancer or student configures a plan or simulation and shares the exact #e= link via WhatsApp or email, the recipient opens the live app pre-loaded with that state—turning every shared scenario into a zero-cost acquisition loop.',
     steps: [
       'Serialize compact state (active view, selections, progress) into URL-safe base64 under #e=.',
       'Provide one-click "Copy Share Link" and "Share on WhatsApp" (wa.me/?text=...) buttons.',
-      'Design a clean @media print stylesheet that hides navbars and ads, printing only the actionable plan and numbers.',
+      'Design a clean @media print stylesheet that hides navbars and buttons, printing only the actionable plan and numbers.',
       'Add JSON Export/Import so power users save templates for repeat workflows.',
     ],
     templateTitle: 'Share Loop & Print UX Specification',
@@ -469,8 +469,8 @@ Share Channels:
 - Copy Full Link (clipboard feedback without alert())
 - WhatsApp Direct Share (https://wa.me/?text=...)
 Print Mode (@media print):
-- Hide header nav, search bar, ads, and share buttons
-- Show title, diagram, active steps, calculator summary, and user notes`,
+- Hide header nav, search bar, and share buttons
+- Show title, diagram, active steps, simulator summary, and user notes`,
     youtubeSearchQuery: 'url hash state sharing whatsapp link print css static web app',
     quiz: {
       question: 'How does encoding state in a URL hash (#e=...) help a client-side app grow?',
@@ -745,7 +745,7 @@ Reply "PILOT" and I'll send the 4-bullet syllabus.`,
       'Many freelancers underprice because they count only the 20 minutes spent prompting and forget the 3 hours spent interviewing the client, verifying facts, revising formatting, and managing admin.',
     steps: [
       'Track every minute on your first 3 deliveries: discovery call, drafting, human QA, revisions, and invoicing.',
-      'Plug real totals into the EarnAICue Margin Calculator below to verify your true effective hourly rate.',
+      'Plug real totals into the EarnAICue Margin Simulator below to verify your true effective hourly rate.',
       'Set a strict floor hourly rate; if a package drops below it, raise the price or tighten revision limits.',
       'Put change-order pricing in writing before kickoff so extra requests stay profitable.',
     ],

@@ -1,6 +1,5 @@
-export const CANONICAL_ORIGIN = 'https://earnaicue.bastelar.com';
-export const ADSENSE_CLIENT_ID = 'ca-pub-4319665628083464';
-export const AFFILIATE_TAG = 'bastelar-21';
+export const CANONICAL_ORIGIN = 'https://bastelar.com/g/earnaicue';
+export const BASTELAR_HUB_ORIGIN = 'https://bastelar.com/';
 
 export type LangCode =
   | 'en'

@@ -1,11 +1,15 @@
-import {AdSenseSlot} from '@/src/components/AdSenseSlot';
 import {EarnAICueSvg} from '@/src/components/EarnAICueSvg';
+import {EcosystemNextSteps} from '@/src/components/EcosystemNextSteps';
 import {Footer} from '@/src/components/Footer';
 import {Header} from '@/src/components/Header';
 import {SeoEditorialGuide} from '@/src/components/SeoEditorialGuide';
 import {TrackWorkspace} from '@/src/components/TrackWorkspace';
 import {ViabilityCalculator} from '@/src/components/ViabilityCalculator';
 import {isValidLangCode, type LangCode} from '@/src/constants/seo';
+import {
+  detectRegionFromPathname,
+  getPrimaryLangForRegion,
+} from '@/src/data/bastelarEcosystem';
 import {getCourseData} from '@/src/data/courseData';
 import {getUiDictionary} from '@/src/i18n';
 import type {CalculatorParams, LessonContent, PersistedState, TrackId} from '@/src/types/course';
@@ -24,6 +28,11 @@ import {useEffect, useMemo, useState} from 'react';
 function buildInitialState(): PersistedState {
   const saved = loadPersistedState();
   const detectedLang = detectInitialLanguage();
+  const regionDetection = detectRegionFromPathname();
+  const regionPrimaryLang = regionDetection.detectedFromPath
+    ? getPrimaryLangForRegion(regionDetection.region)
+    : null;
+
   const shared =
     typeof window !== 'undefined' ? decodeShareHash(window.location.hash) : null;
 
@@ -34,7 +43,7 @@ function buildInitialState(): PersistedState {
 
   const resolvedLang: LangCode = isValidLangCode(queryLang)
     ? queryLang
-    : shared?.g ?? detectedLang;
+    : shared?.g ?? regionPrimaryLang ?? detectedLang;
 
   const mergedCompleted = shared?.c
     ? Array.from(new Set([...saved.completedLessons, ...shared.c]))
@@ -51,6 +60,7 @@ function buildInitialState(): PersistedState {
 
 export default function App() {
   const [state, setState] = useState<PersistedState>(() => buildInitialState());
+  const {region: detectedRegion} = useMemo(() => detectRegionFromPathname(), []);
 
   const dict = useMemo(() => getUiDictionary(state.lang), [state.lang]);
   const {tracks, lessons} = useMemo(() => getCourseData(state.lang), [state.lang]);
@@ -174,7 +184,12 @@ export default function App() {
 
   return (
     <div id="top" className="min-h-screen bg-[#F8FAFC] text-slate-900 flex flex-col">
-      <Header dict={dict} lang={state.lang} onChangeLang={handleChangeLang} />
+      <Header
+        dict={dict}
+        lang={state.lang}
+        detectedRegion={detectedRegion}
+        onChangeLang={handleChangeLang}
+      />
 
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 space-y-8">
         {/* Hero Section */}
@@ -193,7 +208,7 @@ export default function App() {
                 {dict.heroPrimaryCta}
               </a>
               <a
-                href="#margin-calculator"
+                href="#margin-simulator"
                 className="inline-flex h-10 items-center justify-center rounded-lg border border-slate-300 bg-white px-5 text-sm font-semibold text-slate-800 hover:bg-slate-50 transition-colors whitespace-nowrap"
               >
                 {dict.heroSecondaryCta}
@@ -229,26 +244,24 @@ export default function App() {
           onResetAll={handleResetAll}
         />
 
-        {/* Local Project Viability & Margin Calculator */}
+        {/* Local Project Viability & Margin Simulator */}
         <ViabilityCalculator
           dict={dict}
+          lang={state.lang}
           tracks={tracks}
           activeTrack={state.activeTrack}
           params={state.calculatorParams}
           onChangeParams={handleUpdateCalcParams}
         />
 
-        {/* AdSense Slot 1 (Between Interactive Course/Calculator and SEO Editorial Guide) */}
-        <AdSenseSlot slotId="earnaicue-mid-slot" label={dict.adLabel} />
+        {/* Extensive Editorial Guide, Benchmarks, Roadmap & FAQ */}
+        <SeoEditorialGuide dict={dict} lang={state.lang} tracks={tracks} />
 
-        {/* Extensive SEO Editorial Guide, FAQ, Affiliate Block & Transparent Notice */}
-        <SeoEditorialGuide dict={dict} tracks={tracks} />
-
-        {/* AdSense Slot 2 (Bottom of Page) */}
-        <AdSenseSlot slotId="earnaicue-bottom-slot" label={dict.adLabel} />
+        {/* Compact Bastelar Ecosystem Next Steps & Complementary Tools */}
+        <EcosystemNextSteps lang={state.lang} detectedRegion={detectedRegion} />
       </main>
 
-      <Footer dict={dict} />
+      <Footer dict={dict} lang={state.lang} />
     </div>
   );
 }
